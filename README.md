@@ -1,4 +1,4 @@
-# Bonu Jagannadha Swamy (Sai-dhanus) 👋  
+# Bonu Jagannadha Swamy 👋  
 **DevOps Engineer • AWS • Kubernetes • Terraform • CI/CD • Linux**
 
 📍 Vizianagaram, India — Open to relocation to **Berlin, Germany**  
